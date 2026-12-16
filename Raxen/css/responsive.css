@@ -1,0 +1,170 @@
+
+/* Tablet */
+
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        gap: 25px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px 18px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-visual {
+        margin-top: 15px;
+    }
+
+    .device-card {
+        padding: 23px;
+    }
+
+    .section-heading h2,
+    .featured-heading h2 {
+        font-size: 25px;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        width: calc(100% - 60px);
+    }
+
+    .search-box button {
+        width: 100%;
+        margin-top: 7px;
+    }
+
+    .category-grid,
+    .guide-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cta-section {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px;
+    }
+
+    .cta-section h2 {
+        font-size: 23px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .copyright {
+        text-align: left;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions .btn {
+        text-align: center;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 650px) {
+    .battery-page {
+        padding-top: 35px;
+    }
+
+    .battery-panel {
+        padding: 22px 17px;
+    }
+
+    .battery-section-heading h2 {
+        font-size: 22px;
+    }
+
+    .instruction-item {
+        gap: 12px;
+    }
+
+    .step-number {
+        width: 35px;
+        height: 35px;
+    }
+
+    .command-box {
+        align-items: flex-start;
+    }
+
+    .health-summary {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .health-description {
+        text-align: center;
+    }
+
+    .capacity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .upload-area {
+        padding: 30px 12px;
+    }
+}

@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Problems | RAXEN DeviceCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">RAXEN</a>
+
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="maintenance.html">Maintenance</a></li>
+                <li><a href="battery.html">Battery Health</a></li>
+                <li><a href="contact.html">Contact</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main class="maintenance-container">
+
+        <h1>Common PC & Laptop Problems</h1>
+
+        <p>
+            Find common computer problems, understand their causes
+            and explore possible solutions.
+        </p>
+
+        <!-- Search -->
+        <section class="problem-controls">
+
+            <input
+                type="text"
+                id="problemSearch"
+                placeholder="Search problems..."
+            >
+
+            <!-- Category Filter -->
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="hardware">Hardware</option>
+                <option value="software">Software</option>
+                <option value="performance">Performance</option>
+            </select>
+
+        </section>
+
+        <!-- Problem Cards -->
+        <section class="guide-grid" id="problemGrid">
+
+            <article class="guide-card" data-category="hardware">
+
+                <h2>Laptop Overheating</h2>
+
+                <p>
+                    Your laptop becomes unusually hot during normal use
+                    or gaming.
+                </p>
+
+                <p><strong>Possible cause:</strong> Dust buildup,
+                    blocked air vents or heavy workloads.</p>
+
+                <p><strong>Solution:</strong> Keep air vents clear,
+                    clean the cooling area and use a hard surface.</p>
+
+                <button onclick="saveGuide(
+                    'laptop-overheating',
+                    'Laptop Overheating',
+                    'Hardware',
+                    'Causes and solutions for laptop overheating.'
+                )">
+                    ♡ Add to Favourites
+                </button>
+
+            </article>
+
+            <article class="guide-card" data-category="performance">
+
+                <h2>Slow Computer</h2>
+
+                <p>
+                    Your computer takes too long to start or open
+                    applications.
+                </p>
+
+                <p><strong>Possible cause:</strong> Too many startup
+                    applications or low storage space.</p>
+
+                <p><strong>Solution:</strong> Disable unnecessary
+                    startup apps and free up storage.</p>
+
+                <button onclick="saveGuide(
+                    'slow-computer',
+                    'Slow Computer',
+                    'Performance',
+                    'Causes and solutions for a slow computer.'
+                )">
+                    ♡ Add to Favourites
+                </button>
+
+            </article>
+
+            <article class="guide-card" data-category="hardware">
+
+                <h2>Battery Draining Quickly</h2>
+
+                <p>
+                    Your laptop battery loses charge faster than
+                    expected.
+                </p>
+
+                <p><strong>Possible cause:</strong> High screen
+                    brightness, background apps or battery wear.</p>
+
+                <p><strong>Solution:</strong> Reduce brightness,
+                    check background apps and review battery health.</p>
+
+                <button onclick="saveGuide(
+                    'battery-draining',
+                    'Battery Draining Quickly',
+                    'Hardware',
+                    'Causes and solutions for fast battery drain.'
+                )">
+                    ♡ Add to Favourites
+                </button>
+
+            </article>
+
+            <article class="guide-card" data-category="software">
+
+                <h2>Application Not Responding</h2>
+
+                <p>
+                    An application freezes or stops responding.
+                </p>
+
+                <p><strong>Possible cause:</strong> Software errors,
+                    insufficient memory or outdated applications.</p>
+
+                <p><strong>Solution:</strong> Close the application,
+                    restart it and install available updates.</p>
+
+                <button onclick="saveGuide(
+                    'app-not-responding',
+                    'Application Not Responding',
+                    'Software',
+                    'Causes and solutions for frozen applications.'
+                )">
+                    ♡ Add to Favourites
+                </button>
+
+            </article>
+
+            <article class="guide-card" data-category="hardware">
+
+                <h2>Wi-Fi Not Connecting</h2>
+
+                <p>
+                    Your computer cannot connect to a wireless network.
+                </p>
+
+                <p><strong>Possible cause:</strong> Network issues,
+                    adapter problems or incorrect settings.</p>
+
+                <p><strong>Solution:</strong> Restart your router,
+                    check Wi-Fi settings and update network drivers.</p>
+
+                <button onclick="saveGuide(
+                    'wifi-not-connecting',
+                    'Wi-Fi Not Connecting',
+                    'Hardware',
+                    'Causes and solutions for Wi-Fi connection problems.'
+                )">
+                    ♡ Add to Favourites
+                </button>
+
+            </article>
+
+            <article class="guide-card" data-category="software">
+
+                <h2>Windows Update Failed</h2>
+
+                <p>
+                    Windows cannot download or install an update.
+                </p>
+
+                <p><strong>Possible cause:</strong> Insufficient
+                    storage, network issues or update errors.</p>
+
+                <p><strong>Solution:</strong> Check available storage,
+                    restart your computer and run Windows Update
+                    Troubleshooter.</p>
+
+                <button onclick="saveGuide(
+                    'windows-update-failed',
+                    'Windows Update Failed',
+                    'Software',
+                    'Causes and solutions for Windows update errors.'
+                )">
+                    ♡ Add to Favourites
+                </button>
+
+            </article>
+
+        </section>
+
+        <p id="noResults" style="display: none;">
+            No matching problems found. Try another search.
+        </p>
+
+    </main>
+
+    <script src="../js/storage.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/problems.js"></script>
+    <script src="../js/navigation.js"></script>
+
+</body>
+</html>

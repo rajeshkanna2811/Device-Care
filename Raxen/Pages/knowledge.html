@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Knowledge | RAXEN DeviceCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">RAXEN</a>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="maintenance.html">Maintenance</a></li>
+                <li><a href="battery.html">Battery Health</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="maintenance-container">
+
+        <h1>Tech Knowledge</h1>
+        <p>Search computer and technology topics using our knowledge API.</p>
+
+        <section class="problem-controls">
+            <input
+                type="text"
+                id="knowledgeSearch"
+                placeholder="Search RAM, SSD, CPU, laptop battery..."
+            >
+
+            <button id="searchButton">Search</button>
+        </section>
+
+        <p id="apiStatus" aria-live="polite"></p>
+
+        <section id="knowledgeResults" class="guide-grid"></section>
+
+    </main>
+
+    <script src="../js/api.js"></script>
+    <script src="../js/navigation.js"></script>
+</body>
+</html>

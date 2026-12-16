@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favourites | RAXEN DeviceCare</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="../index.html">RAXEN</a>
+
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="maintenance.html">Maintenance</a></li>
+                <li><a href="battery.html">Battery Health</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="maintenance-container">
+
+        <h1>My Favourite Guides</h1>
+
+        <p>Your saved PC and laptop maintenance guides.</p>
+
+        <section class="guide-grid" id="favouritesGrid">
+            <!-- Saved guides appear here -->
+        </section>
+
+        <p id="emptyMessage" style="display: none;">
+            You haven't saved any guides yet.
+            Visit Problems or Maintenance to add favourites.
+        </p>
+
+    </main>
+
+    <script src="../js/storage.js"></script>
+    <script src="../js/favourites.js"></script>
+    <script src="../js/navigation.js"></script>
+
+</body>
+</html>

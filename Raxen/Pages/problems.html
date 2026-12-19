@@ -12,18 +12,28 @@
 
 <body>
 
-    <header>
-        <nav>
-            <a href="../index.html">RAXEN</a>
+   <header class="main-header">
+    <nav class="main-nav">
 
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="maintenance.html">Maintenance</a></li>
-                <li><a href="battery.html">Battery Health</a></li>
-                <li><a href="contact.html">Contact</a></li> 
-            </ul>
-        </nav>
-    </header>
+        <a href="../index.html" class="logo">RAXEN</a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="battery.html">Battery Health</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+            ☰
+        </button>
+
+    </nav>
+</header>
 
     <main class="maintenance-container">
 
@@ -84,7 +94,8 @@
 
             <article class="guide-card" data-category="performance">
 
-                <h2>Slow Computer</h2>
+                <h2>Slow <br>
+                Computer</h2>
 
                 <p>
                     Your computer takes too long to start or open
@@ -171,7 +182,7 @@
                     adapter problems or incorrect settings.</p>
 
                 <p><strong>Solution:</strong> Restart your router,
-                    check Wi-Fi settings and update network drivers.</p>
+                    check Wi-Fi settings, update network drivers and Update your system properly.</p>
 
                 <button onclick="saveGuide(
                     'wifi-not-connecting',

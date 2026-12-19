@@ -12,19 +12,28 @@
 
 <body>
 
-    <header>
-        <nav>
-            <a href="../index.html">RAXEN</a>
+ <header class="main-header">
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="../index.html" class="logo">RAXEN</a>
 
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="maintenance.html">Maintenance</a></li>
-                <li><a href="battery.html">Battery Health</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+        <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-controls="navLinks"
+            aria-expanded="false">
+            ☰
+        </button>
 
+        <ul class="nav-links" id="navLinks">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="maintenance.html">Maintenance</a></li>
+            <li><a href="battery.html">Battery Health</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
     <main class="maintenance-container">
 
         <h1>Contact Us</h1>

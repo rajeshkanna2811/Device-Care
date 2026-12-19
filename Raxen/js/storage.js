@@ -11,7 +11,7 @@ function addFavourite(guide) {
     const favourites = getFavourites();
 
     const alreadyExists = favourites.some(
-        item => item.id === guide.id
+        item => item.id === guide.id 
     );
 
     if (alreadyExists) {

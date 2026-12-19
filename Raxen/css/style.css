@@ -920,62 +920,6 @@ kbd {
     color: var(--muted);
 }
 
-/* Navigation Bar */
-header {
-    width: 100%;
-    padding: 18px 5%;
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-}
-
-header nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-header nav > a {
-    color: var(--primary);
-    font-size: 24px;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-header nav ul {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-header nav ul li a {
-    color: var(--text);
-    text-decoration: none;
-    font-size: 15px;
-    transition: color 0.2s ease;
-}
-
-header nav ul li a:hover {
-    color: var(--primary);
-}
-
-/* Mobile Navigation */
-@media (max-width: 768px) {
-    header nav {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    header nav ul {
-        gap: 14px;
-    }
-}
-
 /* Contact Form */
 
 .contact-container {
@@ -1193,3 +1137,591 @@ header nav ul li a:hover {
     }
 }
 
+/* RAXEN Knowledge Search */
+
+#knowledgeSearch {
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+    padding: 16px 18px;
+    background: #1D2921;
+    color: #F4F2EC;
+    border: 1px solid #35483A;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+    transition: all 0.25s ease;
+}
+
+#knowledgeSearch::placeholder {
+    color: #94A399;
+}
+
+#knowledgeSearch:focus {
+    border-color: #27AE60;
+    box-shadow: 0 0 0 4px rgba(39, 174, 96, 0.13);
+}
+
+#searchButton {
+    padding: 15px 25px;
+    margin-left: 8px;
+    background: #27AE60;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+#searchButton:hover {
+    background: #219653;
+    transform: translateY(-2px);
+}
+
+#searchButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    #knowledgeSearch {
+        max-width: 100%;
+    }
+
+    #searchButton {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* RAXEN Common Problems Search */
+
+#problemSearch,
+#categoryFilter {
+    box-sizing: border-box;
+    background: #1D2921;
+    color: #F4F2EC;
+    border: 1px solid #35483A;
+    border-radius: 10px;
+    padding: 13px 16px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+#problemSearch {
+    width: 100%;
+    max-width: 420px;
+}
+
+#categoryFilter {
+    min-width: 180px;
+    cursor: pointer;
+}
+
+#problemSearch::placeholder {
+    color: #94A399;
+}
+
+#problemSearch:focus,
+#categoryFilter:focus {
+    border-color: #27AE60;
+    box-shadow: 0 0 0 4px rgba(39,174,96,0.13);
+}
+
+#categoryFilter option {
+    background: #1D2921;
+    color: #F4F2EC;
+}
+
+@media (max-width: 600px) {
+    #problemSearch,
+    #categoryFilter {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Mobile Navigation Fix */
+
+@media screen and (max-width: 768px) {
+
+    .main-nav {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block !important;
+        position: relative;
+        z-index: 1002;
+    }
+
+    .nav-links {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 20px;
+        margin: 0;
+        background: #192820;
+        border-top: 1px solid #35483A;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        z-index: 1001;
+        box-sizing: border-box;
+    }
+
+    .nav-links.active {
+        display: flex !important;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 15px 10px;
+        border-bottom: 1px solid #35483A;
+    }
+}
+
+/* =================================
+   RAXEN RESPONSIVE NAVIGATION
+================================= */
+
+.main-header {
+    width: 100%;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: relative;
+    z-index: 1000;
+}
+
+.main-nav {
+    min-height: 76px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: relative;
+}
+
+.main-nav .logo {
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.explore-btn {
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 13px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+
+    .main-header {
+        position: relative;
+        z-index: 1000;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+        padding: 12px 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+        cursor: pointer;
+        z-index: 1002;
+    }
+
+    .main-nav .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        flex-basis: 100%;
+        gap: 0;
+        margin: 10px 0 0;
+        padding: 8px 0;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+    }
+
+    .main-nav .nav-links.active {
+        display: flex;
+    }
+
+    .main-nav .nav-links li a {
+        display: block;
+        padding: 14px 16px;
+    }
+
+    .explore-btn {
+        display: none;
+    }
+}
+
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav .nav-links {
+        display: flex;
+    }
+}
+/* RAXEN DeviceCare - shared header fix
+   Link this file AFTER style.css and responsive.css on each affected page. */
+
+.main-header {
+    width: 100%;
+    padding: 16px clamp(18px, 5vw, 72px);
+    background: #151C18;
+    border-bottom: 1px solid #344139;
+    position: relative;
+    z-index: 1000;
+}
+
+.main-header .main-nav {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: nowrap;
+}
+
+.main-header .logo {
+    color: #F4F2EC;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.main-header .nav-links {
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.main-header .nav-links li {
+    margin: 0;
+    padding: 0;
+}
+
+.main-header .nav-links a {
+    display: inline-block;
+    color: #A5B0A8;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.main-header .nav-links a:hover,
+.main-header .nav-links a.active {
+    color: #27AE60;
+}
+
+.main-header .menu-toggle {
+    display: none !important;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    min-height: 40px;
+    padding: 6px 12px;
+    color: #F4F2EC;
+    background: #1D2721;
+    border: 1px solid #344139;
+    border-radius: 8px;
+    font-size: 23px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        padding: 14px 18px;
+    }
+
+    .main-header .main-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .main-header .logo {
+        order: 1;
+        margin-right: auto;
+    }
+
+    .main-header .menu-toggle {
+        display: inline-flex !important;
+        order: 2;
+        position: relative;
+        z-index: 1002;
+    }
+
+    .main-header .nav-links {
+        display: none !important;
+        order: 3;
+        flex: 0 0 100%;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        margin: 6px 0 0;
+        padding: 7px 0;
+        background: #1D2721;
+        border: 1px solid #344139;
+        border-radius: 10px;
+    }
+
+    .main-header .nav-links.active {
+        display: flex !important;
+    }
+
+    .main-header .nav-links li,
+    .main-header .nav-links a {
+        display: block;
+        width: 100%;
+    }
+
+    .main-header .nav-links a {
+        padding: 13px 16px;
+        box-sizing: border-box;
+    }
+}
+/* RAXEN shared responsive navigation */
+
+.main-header,
+.main-header * {
+    box-sizing: border-box;
+}
+
+.main-header {
+    width: 100%;
+    padding: 16px 5%;
+    position: relative;
+    z-index: 1000;
+    background: #171D1A;
+    border-bottom: 1px solid #35483A;
+}
+
+.main-header .main-nav {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    position: relative;
+}
+
+.main-header .logo {
+    flex: 0 0 auto;
+    color: #27AE60;
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.main-header .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.main-header .nav-links li {
+    margin: 0;
+    padding: 0;
+}
+
+.main-header .nav-links a {
+    display: inline-block;
+    padding: 8px 0;
+    color: #F4F2EC;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.main-header .nav-links a:hover,
+.main-header .nav-links a.active {
+    color: #27AE60;
+}
+
+.main-header .menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 42px;
+    padding: 7px 12px;
+    border: 1px solid #35483A;
+    border-radius: 8px;
+    background: #1D2921;
+    color: #F4F2EC;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.main-header .menu-toggle:focus-visible,
+.main-header .nav-links a:focus-visible {
+    outline: 2px solid #27AE60;
+    outline-offset: 3px;
+}
+
+/* Mobile dropdown */
+@media (max-width: 768px) {
+    .main-header {
+        padding: 14px 5%;
+    }
+
+    .main-header .main-nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .main-header .menu-toggle {
+        display: inline-flex !important;
+        margin-left: auto;
+        position: relative;
+        z-index: 1002;
+    }
+
+    .main-header .nav-links {
+        display: none !important;
+        position: absolute;
+        top: calc(100% + 8px);
+        left: 0;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        margin: 0;
+        padding: 8px;
+        background: #192820;
+        border: 1px solid #35483A;
+        border-radius: 10px;
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+        z-index: 1001;
+    }
+
+    .main-header .nav-links.is-open {
+        display: flex !important;
+    }
+
+    .main-header .nav-links li,
+    .main-header .nav-links a {
+        display: block;
+        width: 100%;
+    }
+
+    .main-header .nav-links a {
+        padding: 13px 14px;
+        border-radius: 6px;
+    }
+
+    .main-header .nav-links a:hover,
+    .main-header .nav-links a.active {
+        background: #24362A;
+    }
+}
+/* Explore Guides - Green Filled Button */
+
+.explore-btn {
+    display: inline-block;
+    padding: 11px 22px;
+    background: #27AE60;
+    color: #FFFFFF;
+    border: 1px solid #27AE60;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: all 0.25s ease;
+}
+
+.explore-btn:hover {
+    background: #219653;
+    border-color: #219653;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(39, 174, 96, 0.25);
+}

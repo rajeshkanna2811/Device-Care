@@ -22,7 +22,7 @@ function saveGuide(id, title, category, description) {
     const guide = {
         id,
         title,
-        category,
+        category,  
         description
     };
 

@@ -23,7 +23,7 @@ function filterProblems() {
         if (matchesSearch && matchesCategory) {
             card.style.display = "";
             visibleCount++;
-        } else {
+        } else { 
             card.style.display = "none";
         }
     });

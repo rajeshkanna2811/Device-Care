@@ -36,7 +36,7 @@ function displayFavourites() {
             removeFavourite(guide.id);
             displayFavourites();
         });
-
+ 
         card.appendChild(title);
         card.appendChild(category);
         card.appendChild(description);

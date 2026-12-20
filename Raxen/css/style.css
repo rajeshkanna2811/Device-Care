@@ -1704,7 +1704,7 @@ kbd {
 }
 /* Explore Guides - Green Filled Button */
 
-.explore-btn {
+.explore-btn { 
     display: inline-block;
     padding: 11px 22px;
     background: #27AE60;

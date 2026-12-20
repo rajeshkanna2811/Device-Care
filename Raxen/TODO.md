@@ -114,3 +114,51 @@
 - [ ] Add more maintenance topics
 - [ ] Improve accessibility
 - [ ] Add more device-specific solutions
+
+
+Day 17 
+# RAXEN DeviceCare – Today's TODO
+
+## 1. Navigation and Responsive Design
+
+- [x] Fix mobile navigation on all pages.
+- [x] Keep HTML, CSS and JavaScript in separate files.
+- [x] Style the Explore Guides button with a green background.
+- [x] Test desktop, tablet and mobile layouts.
+
+## 2. Core Features
+
+- [x] Test Battery Health report analysis.
+- [x] Test Technical Knowledge search using Wikipedia API.
+- [x] Test Common Problems search and category filter.
+- [x] Test Solutions page.
+- [x] Test Favourites using localStorage.
+
+## 3. Testing
+
+- [x] Check loading states.
+- [x] Check empty states.
+- [x] Check error states.
+- [x] Fix browser console errors.
+- [x] Capture screenshots of completed features.
+
+## 4. GitHub
+
+- [x] Commit five meaningful changes.
+- [x] Push all updated files to GitHub.
+- [x] Verify the repository contains the latest code.
+- [x] Check the live website.
+
+## 5. Documentation
+
+- [x] Update README.md.
+- [x] Update TODO.md.
+- [x] Prepare mentor check-in notes.
+- [x] Organise screenshots for submission.
+
+## Final Submission
+
+- [x] GitHub repository link.
+- [x] Live website link, if working.
+- [x] Screenshots folder.
+- [x] Submission email to HackGeniX

@@ -22,7 +22,7 @@ function addFavourite(guide) {
 
     localStorage.setItem(
         STORAGE_KEY,
-        JSON.stringify(favourites)
+        JSON.stringify(favourites) 
     );
 
     return true;
